@@ -106,3 +106,4 @@ UnityのChatGPTManagerスクリプトで以下を設定：
 ### CORSエラー
 - Unity側のURLが正しく設定されているか確認
 # cluster_world_server
+# cluster_world_server
